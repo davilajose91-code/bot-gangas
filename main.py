@@ -2,6 +2,16 @@ import os
 import requests
 import time
 
+
+# Tomar las variables de entorno
+TOKEN = os.environ.get("TELEGRAM_TOKEN")
+CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID")
+
+# Mensaje de prueba
+message = "✅ Bot funcionando correctamente"
+
+# Enviar mensaje
+requests.get(f"https://api.telegram.org/bot{TOKEN}/sendMessage?chat_id={CHAT_ID}&text={message}")
 # ---------------------------
 # CONFIGURACIÓN (Variables de entorno)
 # ---------------------------
